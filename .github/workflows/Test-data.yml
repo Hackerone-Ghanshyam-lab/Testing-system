@@ -1,4 +1,4 @@
-name: Cross Repository Artifact Test
+name: Cross Repository
 
 on:
   workflow_dispatch:
